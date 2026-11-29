@@ -13,8 +13,8 @@ const description = 'Appliance kWh in 2026: who publishes these appliance size a
 const total = Object.values(K.E.COUNTS).reduce((a, b) => a + b, 0);
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[profilePageSchema({ path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'About', path }])]} breadcrumbs={[{ label: 'About' }]}>
+  <header slot="bandeau" class="pb-6"><h1 class="font-serif text-[1.75rem] font-bold max-sm:leading-tight sm:text-3xl md:text-4xl">About Appliance kWh</h1></header>
   <article class="prose prose-slate max-w-none prose-headings:font-serif">
-    <h1>About Appliance kWh</h1>
     <p>{AUTHOR_DESC.en}</p>
     <h2>Why these appliance tools exist</h2>
     <p>Someone replacing a refrigerator or fitting a washer into a closet asks two plain questions: which models fit, and what will they cost to run here. The pages that rank for them are written by stores and makers who want to sell one model, or by energy sites that quote an average wattage and a price per kWh several years old, often next to a form for solar panels or an electricity plan.</p>

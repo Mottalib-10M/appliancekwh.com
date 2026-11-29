@@ -8,8 +8,8 @@ const path = route('contact', lang);
 const description = 'Write to Appliance kWh about a model size, a kWh figure or a state price that looks wrong. E-mail only: nothing sold, nothing passed on to a store or a maker.';
 ---
 <PageLayout title="Contact Appliance kWh: report a size or a price that moved" description={description} lang={lang} noindex={true} jsonLd={[contactPageSchema({ name: 'Contact', description, path, lang })]} breadcrumbs={[{ label: 'Contact' }]} showAuthor={false}>
+  <header slot="bandeau" class="pb-6"><h1 class="font-serif text-[1.75rem] font-bold max-sm:leading-tight sm:text-3xl md:text-4xl">Contact</h1></header>
   <article class="prose prose-slate max-w-none prose-headings:font-serif">
-    <h1>Contact</h1>
     <p>By e-mail: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. There is no form and no phone line, and nothing you write is passed on to a store, a maker or anyone else.</p>
     <h2>What helps us most</h2>
     <ul>

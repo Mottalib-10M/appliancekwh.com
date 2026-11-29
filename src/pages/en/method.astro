@@ -24,8 +24,8 @@ const ex = E.fridges({ style: 'full', maxW: 30, maxH: 67 });
 const exK = K.s(ex.map((f) => f.kwh));
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[webPageSchema({ name: 'How the figures are built', description, path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'How the figures are built', path }])]} breadcrumbs={[{ label: 'How the figures are built' }]}>
+  <header slot="bandeau" class="pb-6"><h1 class="font-serif text-[1.75rem] font-bold max-sm:leading-tight sm:text-3xl md:text-4xl">How the appliance figures are built</h1></header>
   <article class="prose prose-slate max-w-none prose-headings:font-serif">
-    <h1>How the appliance figures are built</h1>
     <p><strong>Every count on the site is a count of real models on the ENERGY STAR certified lists of {K.day(K.UPDATED)}, kept when the maker lists them for the United States. Every running cost is the model's yearly kWh from the Department of Energy test times the average home price of electricity in the state, from the EIA, for {K.MONTH}.</strong></p>
     <p>{VALUE}</p>
     <h2>1. The model lists</h2>
