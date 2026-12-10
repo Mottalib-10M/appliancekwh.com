@@ -1,7 +1,7 @@
 /**
  * The calculators of the site, rendered by components/calc/SpecTool.tsx (full tool) and MiniSim.tsx (mini-simulator).
  * Every figure comes from the engine (lib/engine/appliances.ts): the ENERGY STAR certified model lists of
- * 12 November 2026 and the EIA residential price of each state for August 2026. No wattage is assumed anywhere:
+ * the date in appliances.json and the EIA residential price of each state for the month in eia.json. No wattage is assumed anywhere:
  * a running cost always starts from the measured yearly kWh of real certified models.
  * `arg` overrides the default of any field by its id. This file ships to the browser.
  */

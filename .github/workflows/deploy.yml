@@ -56,9 +56,6 @@ jobs:
       - name: Tests
         run: npx vitest run
 
-      - name: Build
-        run: npm run build
-
       - name: Commit the new readings
         id: commit
         if: github.event_name != 'push'
@@ -69,6 +66,10 @@ jobs:
           if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; else
             git commit -m "ENERGY STAR and EIA read on $(date -u +%F)" && git push && echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+
+      # Build after the commit: scripts/date-maj.mjs (prebuild) dates the pages from the last commit of src/.
+      - name: Build
+        run: npm run build
 
       - uses: actions/upload-pages-artifact@v3
         with:

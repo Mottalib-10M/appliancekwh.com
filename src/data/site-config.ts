@@ -10,7 +10,8 @@ export const CURRENCY = 'USD';
 export const YEAR = 2026;
 /** Année de création du site — signal d'ancienneté (RECETTE §8.0). */
 export const SITE_FOUNDED = '2026';
-export const LAST_UPDATED = '2026-11-13';
+/** Date du dernier commit qui touche src/ (scripts/date-maj.mjs, lancé par prebuild ; MASTERFACTORY IV.8.2). */
+export { date as LAST_UPDATED } from './date-maj.json';
 export const AUTHOR_NAME = 'Radif Partners';
 export const AUTHOR_ROLE: Record<string, string> = {"en": "Independent publisher of appliance size and energy cost tools built on the ENERGY STAR certified product lists and EIA state electricity prices"};
 export const AUTHOR_DESC: Record<string, string> = {"en": "Radif Partners turns two public data sets into a buyer's answer: the measured yearly kWh and the published height, width and depth of every appliance model on the ENERGY STAR certified lists, and the average residential electricity price in each state from the Energy Information Administration. We count how many models fit a given space, what they use and what that costs where you live. We sell no appliance, earn no commission and ask for no contact details."};

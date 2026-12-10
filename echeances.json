@@ -1,0 +1,6 @@
+[
+  {"page": "/en/electricity-cost-by-state/", "chiffre": "Prix résidentiel par État, octobre 2026 (EPM table 5.6.A)", "source": "EIA Electric Power Monthly", "relireLe": "2026-12-23"},
+  {"page": "/en/appliance-electricity-cost-2027/", "chiffre": "Prévision STEO du prix résidentiel 2026 et 2027", "source": "EIA Short-Term Energy Outlook", "relireLe": "2027-01-12"},
+  {"page": "/en/", "chiffre": "Premier prix mesuré 2027 par État (janvier 2027)", "source": "EIA Electric Power Monthly", "relireLe": "2027-03-26"}
+  ,{"page": "/en/refrigerator-electricity-use/", "chiffre": "Premier prix mesuré 2027 par État (janvier 2027)", "source": "EIA Electric Power Monthly", "relireLe": "2027-03-26"}
+]

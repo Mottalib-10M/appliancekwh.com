@@ -71,7 +71,7 @@ ${h.mini('fridgeCost', { t: 'What a refrigerator of your style and size costs to
     { title: 'Refrigerator dimensions and running costs in 2027', id: 'y2027', html: (h: Helpers) => `
 <p>Sizes and certified kWh do not follow the calendar: the ENERGY STAR list changes whenever a maker certifies or drops a model, and this site reads it again with each update. What changes in 2027 is the price of a kWh.</p>
 <ul>
-<li>Already official: the ${h.src('eia_steo', 'EIA Short-Term Energy Outlook')} of ${K.day(K.P.steo.release)} forecasts ${K.dec(K.P.steo.us2027, 1)}¢ per kWh for homes in 2027 (U.S. average), against ${K.dec(K.P.steo.us2026, 1)}¢ in 2026. It is a forecast, revised every month; the next edition is due on December 8, 2026.</li>
+<li>Already official: the ${h.src('eia_steo', 'EIA Short-Term Energy Outlook')} of ${K.day(K.P.steo.release)} forecasts ${K.dec(K.P.steo.us2027, 1)}¢ per kWh for homes in 2027 (U.S. average), against ${K.dec(K.P.steo.us2026, 1)}¢ in 2026. It is a forecast, revised every month; the next edition is due on ${K.day(K.P.steo.next)}.</li>
 <li>Not yet published: measured 2027 prices by state. The EIA publishes them in the Electric Power Monthly about two months after each month ends, so January 2027 is expected in late March 2027.</li>
 </ul>
 <p>The tool above will price models at 2027 state prices as soon as the EIA publishes them. Until then, the ${h.a('appliance-electricity-cost-2027', '2027 running cost page')} prices five certified appliances at the forecast.</p>

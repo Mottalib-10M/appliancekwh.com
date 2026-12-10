@@ -17,11 +17,12 @@ describe('data', () => {
     for (const s of E.STATES) { expect(s.now).toBeGreaterThan(5); expect(s.now).toBeLessThan(80); }
     expect(E.US.now).toBe((EIA as { states: Record<string, { now: number }> }).states['U.S. Total'].now);
   });
-  it('reads August 2026 from table 5.6.A (Connecticut 24.51, Maine 32.11, Massachusetts 30.48)', () => {
-    expect(E.PRICE_MONTH).toBe('August 2026');
-    expect(E.stateBySlug('connecticut').now).toBe(24.51);
-    expect(E.stateBySlug('maine').now).toBe(32.11);
-    expect(E.stateBySlug('massachusetts').now).toBe(30.48);
+  it('reads the latest month of table 5.6.A for every state (Connecticut, Maine, Massachusetts)', () => {
+    expect(E.PRICE_MONTH).toMatch(/^[A-Z][a-z]+ 20\d\d$/);
+    const st = (EIA as { states: Record<string, { now: number }> }).states;
+    expect(E.stateBySlug('connecticut').now).toBe(st['Connecticut'].now);
+    expect(E.stateBySlug('maine').now).toBe(st['Maine'].now);
+    expect(E.stateBySlug('massachusetts').now).toBe(st['Massachusetts'].now);
   });
   it('excludes wine coolers from refrigerators', () => {
     expect(E.FRIDGES.some((f) => /Cooler/.test(f.type))).toBe(false);
