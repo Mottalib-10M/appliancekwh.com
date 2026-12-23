@@ -1,216 +1,216 @@
 {
-"title": "by State, September 2026 and 2025 (Cents per Kilowatthour)",
-"month": "September 2026",
-"prev": "September 2025",
-"retrieved": "2026-12-21",
+"title": "by State, October 2026 and 2025 (Cents per Kilowatthour)",
+"month": "October 2026",
+"prev": "October 2025",
+"retrieved": "2026-12-23",
 "states": {
 "Connecticut": {
-"now": 27.09,
-"year_ago": 30.41
+"now": 25.26,
+"year_ago": 27.66
 },
 "Maine": {
-"now": 31.29,
-"year_ago": 27.88
+"now": 30.44,
+"year_ago": 26.56
 },
 "Massachusetts": {
-"now": 30.97,
-"year_ago": 30.31
+"now": 30.94,
+"year_ago": 31.29
 },
 "New Hampshire": {
-"now": 29.17,
-"year_ago": 27.74
-},
-"Rhode Island": {
-"now": 29.93,
-"year_ago": 28.33
-},
-"Vermont": {
-"now": 24.83,
-"year_ago": 23.79
-},
-"New Jersey": {
-"now": 24.64,
-"year_ago": 23.32
-},
-"New York": {
-"now": 28.42,
-"year_ago": 27.28
-},
-"Pennsylvania": {
-"now": 22.2,
-"year_ago": 20.43
-},
-"Illinois": {
-"now": 19.14,
-"year_ago": 19.01
-},
-"Indiana": {
-"now": 17.05,
-"year_ago": 16.99
-},
-"Michigan": {
-"now": 23.17,
-"year_ago": 21.22
-},
-"Ohio": {
-"now": 19.09,
-"year_ago": 17.53
-},
-"Wisconsin": {
-"now": 19.42,
-"year_ago": 18.63
-},
-"Iowa": {
-"now": 14.99,
-"year_ago": 14.67
-},
-"Kansas": {
-"now": 15.83,
-"year_ago": 15.06
-},
-"Minnesota": {
-"now": 17.37,
-"year_ago": 17.07
-},
-"Missouri": {
-"now": 16.01,
-"year_ago": 15.62
-},
-"Nebraska": {
-"now": 13.87,
-"year_ago": 13.46
-},
-"North Dakota": {
-"now": 14.29,
-"year_ago": 13.65
-},
-"South Dakota": {
-"now": 16.31,
-"year_ago": 14.68
-},
-"Delaware": {
-"now": 18.89,
-"year_ago": 18.14
-},
-"District of Columbia": {
-"now": 25.82,
-"year_ago": 23.64
-},
-"Florida": {
-"now": 14.74,
-"year_ago": 15.77
-},
-"Georgia": {
-"now": 16.27,
-"year_ago": 15.28
-},
-"Maryland": {
-"now": 21.54,
-"year_ago": 21.1
-},
-"North Carolina": {
-"now": 15.41,
-"year_ago": 15.08
-},
-"South Carolina": {
-"now": 16.5,
-"year_ago": 15.51
-},
-"Virginia": {
-"now": 17.74,
-"year_ago": 16.61
-},
-"West Virginia": {
-"now": 16.23,
-"year_ago": 16.11
-},
-"Alabama": {
-"now": 16.64,
-"year_ago": 16.4
-},
-"Kentucky": {
-"now": 13.54,
-"year_ago": 13.4
-},
-"Mississippi": {
-"now": 14.47,
-"year_ago": 13.96
-},
-"Tennessee": {
-"now": 13.29,
-"year_ago": 13.3
-},
-"Arkansas": {
-"now": 14.54,
-"year_ago": 13.82
-},
-"Louisiana": {
-"now": 13.33,
-"year_ago": 12.33
-},
-"Oklahoma": {
-"now": 15.22,
-"year_ago": 14.89
-},
-"Texas": {
-"now": 15.91,
-"year_ago": 15.77
-},
-"Arizona": {
-"now": 14.92,
-"year_ago": 15.26
-},
-"Colorado": {
-"now": 17.88,
-"year_ago": 16.49
-},
-"Idaho": {
-"now": 14.39,
-"year_ago": 12.5
-},
-"Montana": {
-"now": 15.69,
-"year_ago": 14.64
-},
-"Nevada": {
-"now": 13.25,
-"year_ago": 13.28
-},
-"New Mexico": {
-"now": 16.96,
-"year_ago": 16.26
-},
-"Utah": {
-"now": 13.41,
-"year_ago": 14.03
-},
-"Wyoming": {
-"now": 14.96,
-"year_ago": 14.97
-},
-"California": {
-"now": 30.86,
-"year_ago": 31.89
-},
-"Oregon": {
-"now": 15.73,
-"year_ago": 16.04
-},
-"Washington": {
-"now": 15,
-"year_ago": 13.8
-},
-"Alaska": {
-"now": 28,
+"now": 29.24,
 "year_ago": 27.22
 },
+"Rhode Island": {
+"now": 34.22,
+"year_ago": 31.18
+},
+"Vermont": {
+"now": 25.77,
+"year_ago": 24.65
+},
+"New Jersey": {
+"now": 23.36,
+"year_ago": 22.49
+},
+"New York": {
+"now": 28.59,
+"year_ago": 27
+},
+"Pennsylvania": {
+"now": 22.14,
+"year_ago": 20.48
+},
+"Illinois": {
+"now": 19.95,
+"year_ago": 18.7
+},
+"Indiana": {
+"now": 18.14,
+"year_ago": 17.02
+},
+"Michigan": {
+"now": 22.84,
+"year_ago": 20.47
+},
+"Ohio": {
+"now": 19.77,
+"year_ago": 17.77
+},
+"Wisconsin": {
+"now": 18.94,
+"year_ago": 18.27
+},
+"Iowa": {
+"now": 14.45,
+"year_ago": 13.36
+},
+"Kansas": {
+"now": 15.45,
+"year_ago": 15.03
+},
+"Minnesota": {
+"now": 15.8,
+"year_ago": 16.34
+},
+"Missouri": {
+"now": 13.46,
+"year_ago": 12.79
+},
+"Nebraska": {
+"now": 13.73,
+"year_ago": 12.74
+},
+"North Dakota": {
+"now": 13.42,
+"year_ago": 12.81
+},
+"South Dakota": {
+"now": 15.75,
+"year_ago": 14.01
+},
+"Delaware": {
+"now": 19.9,
+"year_ago": 18.33
+},
+"District of Columbia": {
+"now": 26.66,
+"year_ago": 23.92
+},
+"Florida": {
+"now": 15.38,
+"year_ago": 15.72
+},
+"Georgia": {
+"now": 15.11,
+"year_ago": 14.51
+},
+"Maryland": {
+"now": 22.2,
+"year_ago": 22.36
+},
+"North Carolina": {
+"now": 16.77,
+"year_ago": 15.01
+},
+"South Carolina": {
+"now": 16.95,
+"year_ago": 15.82
+},
+"Virginia": {
+"now": 17.89,
+"year_ago": 16.35
+},
+"West Virginia": {
+"now": 16.76,
+"year_ago": 16.17
+},
+"Alabama": {
+"now": 16.8,
+"year_ago": 16.7
+},
+"Kentucky": {
+"now": 14.17,
+"year_ago": 13.48
+},
+"Mississippi": {
+"now": 15.34,
+"year_ago": 14.45
+},
+"Tennessee": {
+"now": 13.21,
+"year_ago": 13.08
+},
+"Arkansas": {
+"now": 13.84,
+"year_ago": 13.29
+},
+"Louisiana": {
+"now": 13.5,
+"year_ago": 12.37
+},
+"Oklahoma": {
+"now": 14.66,
+"year_ago": 14.52
+},
+"Texas": {
+"now": 16.17,
+"year_ago": 16.03
+},
+"Arizona": {
+"now": 15.46,
+"year_ago": 15.55
+},
+"Colorado": {
+"now": 17.04,
+"year_ago": 16.08
+},
+"Idaho": {
+"now": 13.25,
+"year_ago": 12.46
+},
+"Montana": {
+"now": 15.12,
+"year_ago": 14.27
+},
+"Nevada": {
+"now": 13.77,
+"year_ago": 13.78
+},
+"New Mexico": {
+"now": 16.15,
+"year_ago": 14.72
+},
+"Utah": {
+"now": 12.78,
+"year_ago": 13.61
+},
+"Wyoming": {
+"now": 15.75,
+"year_ago": 15.09
+},
+"California": {
+"now": 32.78,
+"year_ago": 33.62
+},
+"Oregon": {
+"now": 16.37,
+"year_ago": 16.23
+},
+"Washington": {
+"now": 15.04,
+"year_ago": 14.07
+},
+"Alaska": {
+"now": 28.54,
+"year_ago": 26.5
+},
 "Hawaii": {
-"now": 48.31,
-"year_ago": 39.53
+"now": 49.68,
+"year_ago": 39.74
 },
 "U.S. Total": {
-"now": 18.17,
-"year_ago": 18.05
+"now": 18.64,
+"year_ago": 17.95
 }
 }
 }
